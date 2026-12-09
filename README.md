@@ -1,6 +1,6 @@
 # راست‌آکادمی | Rust Academy
 
-**نسخهٔ زنده: [rust-academy-rho.vercel.app](https://rust-academy-rho.vercel.app)**
+**نسخهٔ زنده: [ruststd.vercel.app](https://ruststd.vercel.app)**
 
 سایت جامع آموزش زبان Rust به زبان فارسی — از صفر مطلق تا سطح حرفه‌ای. همه‌چیز داخل خود سایت است: نقشه راه، تمرین‌ها با پاسخ کامل، کتاب، مستندات، سنجش دانش و ردیابی پیشرفت.
 
