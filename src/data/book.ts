@@ -1389,7 +1389,7 @@ fn main() {
     let sum: i32 = numbers.iter().sum();
     let max = numbers.iter().max();
 
-    println!("{evens:?} {sum} {max:?");
+    println!("{evens:?} {sum} {max:?}");
 }`,
       },
       { type: "h3", text: "پیاده‌سازی Iterator سفارشی" },
@@ -2053,7 +2053,7 @@ fn main() {
     let a = Millimeters(500);
     let b = Meters(2);
     let c = a + b;
-    println!("{c:?"); // ۲۵۰۰ میلی‌متر
+    println!("{c:?}"); // ۲۵۰۰ میلی‌متر
 }`,
       },
       { type: "h3", text: "ماکروهای اعلانی با macro_rules!" },
@@ -2079,7 +2079,7 @@ fn main() {
         "زرد" => 50,
     };
 
-    println!("{scores:?");
+    println!("{scores:?}");
 }`,
       },
       {

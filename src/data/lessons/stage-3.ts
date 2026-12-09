@@ -101,7 +101,7 @@ export const lessonsStage3: Lesson[] = [
 
     let pair = (1, 2.5, true); // tuple ای که همه فیلدهایش Copy هستند
     let pair2 = pair;
-    println!("{:?} و {:?", pair, pair2);
+    println!("{:?} و {:?}", pair, pair2);
 }`,
       },
       {
@@ -437,7 +437,7 @@ fn main() {
     // اسلایس روی آرایه هم دقیقاً همین‌طور است:
     let nums = [1, 2, 3, 4, 5];
     let middle: &[i32] = &nums[1..4];
-    println!("{middle:?"); // [2, 3, 4]
+    println!("{middle:?}"); // [2, 3, 4]
 }`,
       },
       { type: "h3", text: "راه‌حل: بازگشت اسلایس به‌جای اندیس" },
@@ -687,7 +687,7 @@ fn main() {
 
     println!("مساحت big: {}", area(&big));
     println!("big میزبان small است؟ {}", can_hold(&big, &small));
-    println!("{big:?"); // خروجی Debug به لطف derive
+    println!("{big:?}"); // خروجی Debug به لطف derive
 }`,
       },
       {
@@ -754,7 +754,7 @@ fn main() {
     let mut r = Rect::new(30, 50);
     println!("مساحت: {}", r.area());
     r.grow(5);
-    println!("{r:?");
+    println!("{r:?}");
     println!("جای کافی دارد؟ {}", r.can_hold(&Rect::new(10, 20)));
 }`,
       },
@@ -799,7 +799,7 @@ fn main() {
     b.push('b');
     let text = b.into_uppercase(); // b از اینجا مصرف شد
     println!("{text}");
-    // println!("{b:?"); // خطا: b مالکیتش منتقل شده
+    // println!("{b:?}"); // خطا: b مالکیتش منتقل شده
 }`,
       },
       { type: "h3", text: "توابع وابسته (Associated Functions)" },
@@ -875,7 +875,7 @@ impl Rect {
 
 fn main() {
     let r = Rect::new().width(30).height(50);
-    println!("{r:?"); // Rect { width: 30, height: 50 }
+    println!("{r:?}"); // Rect { width: 30, height: 50 }
 }`,
       },
       { type: "h3", text: "متد در برابر تابع آزاد" },

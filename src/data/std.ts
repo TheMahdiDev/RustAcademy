@@ -47,7 +47,7 @@ export const stdModules: StdModule[] = [
     let maybe: Option<&i32> = v.get(1);
     let missing: Option<&i32> = v.get(100);
 
-    println!("{second} / {maybe:?} / {missing:?");
+    println!("{second} / {maybe:?} / {missing:?}");
 
     // پیمایش با قرض‌گرفتن
     for x in &v {
@@ -59,7 +59,7 @@ export const stdModules: StdModule[] = [
     for x in &mut w {
         *x *= 10;
     }
-    println!("{w:?");
+    println!("{w:?}");
 }`,
       },
       {
@@ -78,11 +78,11 @@ export const stdModules: StdModule[] = [
     let first = v.remove(0);     // حذف با ایندکس؛ عناصر جابه‌جا می‌شوند
     v.retain(|n| *n % 2 == 1);   // فقط عناصری که شرط را دارند می‌مانند
 
-    println!("{last:?} — {first} — {v:?");
+    println!("{last:?} — {first} — {v:?}");
 
     // تبدیل iterator به Vec — الگوی پرکاربرد
     let squares: Vec<i32> = (1..=5).map(|n| n * n).collect();
-    println!("{squares:?");
+    println!("{squares:?}");
 }`,
       },
       {
@@ -138,7 +138,7 @@ export const stdModules: StdModule[] = [
     let trimmed = "   فضای اضافی   ".trim();
 
     println!("{upper}");
-    println!("{words:?");
+    println!("{words:?}");
     println!("{replaced} — {has_rust} — «{trimmed}»");
 
     // الحاق: سمت چپ باید مالک (String) باشد
@@ -168,7 +168,7 @@ export const stdModules: StdModule[] = [
 
     // گرفتن کاراکتر nام با nth
     let second = "سلام".chars().nth(1);
-    println!("{second:?");
+    println!("{second:?}");
 }`,
       },
       { type: "h3", text: "کدام را در امضای تابع بنویسیم؟" },
@@ -246,8 +246,8 @@ fn main() {
     }
 
     let top = counts.iter().max_by_key(|(_, count)| **count).unwrap();
-    println!("پرتکرار: {top:?");
-    println!("{counts:?");
+    println!("پرتکرار: {top:?}");
+    println!("{counts:?}");
 }`,
       },
       { type: "h3", text: "HashSet و عملیات مجموعه‌ای" },
@@ -264,8 +264,8 @@ fn main() {
     let common: HashSet<i32> = a.intersection(&b).copied().collect();
     let all: HashSet<i32> = a.union(&b).copied().collect();
 
-    println!("اشتراک: {common:?");
-    println!("اجتماع: {all:?");
+    println!("اشتراک: {common:?}");
+    println!("اجتماع: {all:?}");
     println!("آیا 5 در a هست؟ {}", a.contains(&5));
 }`,
       },
@@ -302,13 +302,13 @@ fn main() {
     q.push_back(2);
     q.push_front(0);  // ابتدای صف — هزینه ثابت
 
-    println!("{q:?");
+    println!("{q:?}");
     println!("جلو: {:?} — عقب: {:?}", q.pop_front(), q.pop_back());
 
     // به‌عنوان پنجره با چرخش
     let mut window: VecDeque<u32> = (1..=5).collect();
     window.rotate_left(2);
-    println!("{window:?");
+    println!("{window:?}");
 }`,
       },
       { type: "h3", text: "BTreeMap — نگاشت مرتب" },
@@ -335,7 +335,7 @@ fn main() {
     }
 
     let next = ages.range(25..).next();
-    println!("اولین کلید بعد از 25: {next:?");
+    println!("اولین کلید بعد از 25: {next:?}");
 }`,
       },
       { type: "h3", text: "BinaryHeap — صف اولویت" },
@@ -430,7 +430,7 @@ fn main() {
         .filter(|n| *n > 0)
         .and_then(|n| if n % 2 == 0 { Some(n / 2) } else { None });
 
-    println!("{doubled:?} — {text:?} — {fallback} — {lazy} — {chained:?");
+    println!("{doubled:?} — {text:?} — {fallback} — {lazy} — {chained:?}");
 }`,
       },
       {
@@ -547,7 +547,7 @@ fn main() {
 fn main() {
     // زنجیره‌کردن دو عملیات که هر دو می‌توانند شکست بخورند
     let chained = parse_positive("5").and_then(|n| parse_positive(&n.to_string()));
-    println!("{chained:?");
+    println!("{chained:?}");
 
     // وقتی شکست قابل تحمل است
     let fallback = parse_positive("abc").unwrap_or(0);
@@ -555,7 +555,7 @@ fn main() {
 
     // تبدیل به Option وقتی علت خطا مهم نیست
     let as_option = parse_positive("7").ok();
-    println!("{as_option:?");
+    println!("{as_option:?}");
 }`,
       },
       {
@@ -594,7 +594,7 @@ fn main() {
         .map(|n| n * n)
         .collect();
 
-    println!("{evens_squared:?");
+    println!("{evens_squared:?}");
 
     // collect با هر نوع هدفی کار می‌کند
     let unique: std::collections::HashSet<i32> = nums.iter().copied().collect();
@@ -637,7 +637,7 @@ fn main() {
 
     // zip: جفت‌کردن دو دنباله
     let pairs: Vec<(&str, i32)> = names.iter().copied().zip(scores).collect();
-    println!("{pairs:?");
+    println!("{pairs:?}");
 
     // enumerate: ایندکس‌دار پیمایش می‌کند
     for (i, name) in names.iter().enumerate() {
@@ -646,16 +646,16 @@ fn main() {
 
     // chain: چسباندن دو دنباله
     let all: Vec<i32> = [1, 2].into_iter().chain([3, 4]).collect();
-    println!("{all:?");
+    println!("{all:?}");
 
     // take_while: تا وقتی شرط برقرار است ادامه بده
     let head: Vec<i32> = [2, 4, 5, 6].into_iter().take_while(|n| *n % 2 == 0).collect();
-    println!("{head:?");
+    println!("{head:?}");
 
     // flatten: تخت‌کردن ساختار تو در تو
     let nested = vec![vec![1, 2], vec![3], vec![4, 5]];
     let flat: Vec<i32> = nested.into_iter().flatten().collect();
-    println!("{flat:?");
+    println!("{flat:?}");
 }`,
       },
       {
@@ -676,7 +676,7 @@ fn main() {
 
     // مصرف باقی‌مانده
     let rest: Vec<i32> = it.collect();
-    println!("{rest:?");
+    println!("{rest:?}");
 }`,
       },
     ],
@@ -1046,7 +1046,7 @@ fn main() {
 
     // صبر برای پایان پروسه
     let status = child.wait().expect("صبر شکست خورد");
-    println!("پایان با وضعیت: {status:?");
+    println!("پایان با وضعیت: {status:?}");
 
     // خروج از برنامه با کد مشخص؛ از main برنمی‌گردیم
     if status.success() {
@@ -1125,7 +1125,7 @@ fn main() {
     });
 
     let result = handle.join().unwrap();
-    println!("{result:?");
+    println!("{result:?}");
 }`,
       },
       { type: "h3", text: "نخ‌های scoped — قرض‌گرفتن بدون Arc" },
@@ -1453,7 +1453,7 @@ fn main() {
 
     // compare_exchange: فقط اگر مقدار همان انتظار بود، تغییر کن
     let result = counter.compare_exchange(5, 100, Ordering::SeqCst, Ordering::SeqCst);
-    println!("{result:?");
+    println!("{result:?}");
 }`,
       },
       {
@@ -1587,7 +1587,7 @@ fn main() {
 
     let elapsed = start.elapsed();
     println!("جمع: {sum}");
-    println!("زمان سپری‌شده: {elapsed:?");
+    println!("زمان سپری‌شده: {elapsed:?}");
     println!("به میلی‌ثانیه: {}", elapsed.as_millis());
 }`,
       },
@@ -1605,7 +1605,7 @@ fn main() {
 
     let combined = Duration::from_millis(500) + Duration::from_millis(500);
     assert_eq!(combined, Duration::from_secs(1));
-    println!("{combined:?");
+    println!("{combined:?}");
 }`,
       },
       { type: "h3", text: "SystemTime — ساعت واقعی" },
@@ -1676,8 +1676,8 @@ impl fmt::Debug for Point {
 fn main() {
     let p = Point { x: 3, y: 7 };
     println!("Display: {p}");
-    println!("Debug: {p:?");
-    println!("Pretty: {p:#?");
+    println!("Debug: {p:?}");
+    println!("Pretty: {p:#?}");
 }`,
       },
       { type: "h3", text: "syntax کامل placeholder ها" },
@@ -1705,7 +1705,7 @@ fn main() {
 
     // Debug ساده و چندخطی
     let v = vec![1, 2, 3];
-    println!("{v:?} و {v:#?");
+    println!("{v:?} و {v:#?}");
 }`,
       },
       { type: "h3", text: "خانواده ماکروها" },
@@ -1813,12 +1813,12 @@ impl TryFrom<u32> for Port {
 
 fn main() {
     match Port::try_from(99999) {
-        Ok(p) => println!("{p:?") ,
+        Ok(p) => println!("{p:?}"),
         Err(e) => println!("خطا: {e}"),
     }
 
     let ok: Result<Port, _> = 80u32.try_into();
-    println!("{ok:?");
+    println!("{ok:?}");
 }`,
       },
       { type: "h3", text: "AsRef و AsMut — پذیرش چند نوع" },
@@ -1844,7 +1844,7 @@ fn main() {
 
     let mut v = vec![1, 2, 3];
     double_in_place(&mut v); // &mut Vec<i32> به &mut [i32] تبدیل می‌شود
-    println!("{v:?");
+    println!("{v:?}");
 }`,
       },
     ],
@@ -1891,7 +1891,7 @@ fn main() {
     // مرتب‌سازی با Ord
     let mut tasks = vec![b, a.clone()];
     tasks.sort();
-    println!("{tasks:#?");
+    println!("{tasks:#?}");
 
     // HashSet کار می‌کند چون Hash و Eq داریم
     let mut set = HashSet::new();
@@ -1981,8 +1981,8 @@ fn main() {
     let a = Vec2 { x: 1.0, y: 2.0 };
     let b = Vec2 { x: 3.0, y: 4.0 };
 
-    println!("{:?", a + b);
-    println!("{:?", !a);
+    println!("{:?}", a + b);
+    println!("{:?}", !a);
 }`,
       },
       { type: "h3", text: "Index و IndexMut — ایندکس‌گذاری" },
@@ -2105,7 +2105,7 @@ fn main() {
     // take: مقدار قبلی را می‌دهد و جایگزین با Default می‌گذارد
     let mut s = String::from("قدیمی");
     let old = mem::take(&mut s);
-    println!("قبلی: {old} — جدید: {s:?");
+    println!("قبلی: {old} — جدید: {s:?}");
 
     // replace: جایگزینی با مقدار دلخواه و تحویل قبلی
     let old2 = mem::replace(&mut s, String::from("جدید"));

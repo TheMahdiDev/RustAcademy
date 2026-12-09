@@ -357,12 +357,12 @@ impl From<i32> for Number {
 
 fn main() {
     let num = Number::from(30);
-    println!("{num:?");
+    println!("{num:?}");
 
     // Into به‌صورت خودکار وقتی From پیاده شده باشد:
     let int = 5;
     let num2: Number = int.into();
-    println!("{num2:?");
+    println!("{num2:?}");
 }`,
       },
       { type: "h3", text: "TryFrom و TryInto" },
@@ -396,7 +396,7 @@ fn main() {
 
     // تبدیل عددی شکست‌پذیر:
     let below_zero: Result<i16, _> = (-300).try_into();
-    println!("{below_zero:?");
+    println!("{below_zero:?}");
 }`,
       },
       { type: "h3", text: "ToString و FromStr" },
@@ -467,7 +467,7 @@ fn main() {
         2 * x; // با سمی‌کولن: مقدار بلوک () می‌شود
     };
 
-    println!("x: {x}، y: {y}، z: {z:?");
+    println!("x: {x}، y: {y}، z: {z:?}");
 }`,
       },
       { type: "h3", text: "گزاره let" },
@@ -1011,12 +1011,12 @@ struct Pair<T> {
 
 impl<T: Display> Pair<T> {
     fn show(&self) {
-        println!("({}, {})", self.first, self.second);
+        println!("({}، {})", self.first, self.second);
     }
 }
 
 fn print_pair<T: Debug, U: Debug>(a: T, b: U) {
-    println!("{a:?} — {b:?");
+    println!("{a:?} — {b:?}");
 }
 
 fn compare<T, U>(a: T, b: U) -> String
@@ -1024,7 +1024,7 @@ where
     T: Debug + PartialOrd,
     U: Debug,
 {
-    format!("مقایسه {a:?} با {b:?")
+    format!("مقایسه {a:?} با {b:?}")
 }
 
 fn main() {
@@ -1188,7 +1188,7 @@ fn main() {
     let a = Point { x: 1, y: 2 };
     let b = Point { x: 3, y: 4 };
 
-    println!("{a:?"); // Debug از derive
+    println!("{a:?}"); // Debug از derive
     println!("{}", a + b); // Add سربارگذاری‌شده
 }`,
       },
@@ -1261,7 +1261,7 @@ where
     T: Debug,
     U: Debug,
 {
-    format!("{a:?} و {b:?")
+    format!("{a:?} و {b:?}")
 }
 
 fn main() {
@@ -1449,7 +1449,7 @@ fn main() -> Result<(), ParseIntError> {
     println!("طول: {} دوم: {}", v.len(), v[1]);
 
     let squared: Vec<i32> = v.iter().map(|&x| x * x).collect();
-    println!("{squared:?");
+    println!("{squared:?}");
 }`,
       },
       { type: "h3", text: "String و HashMap" },
@@ -1480,7 +1480,7 @@ fn main() {
         *counts.entry(word.to_string()).or_insert(0) += 1;
     }
 
-    println!("{counts:?");
+    println!("{counts:?}");
 }`,
       },
     ],

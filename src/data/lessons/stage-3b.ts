@@ -263,7 +263,7 @@ fn main() {
     while let Some(top) = stack.pop() {
         println!("pop شد: {top}");
     }
-    println!("باقی‌مانده: {:?", stack); // []
+    println!("باقی‌مانده: {:?}", stack); // []
 }`,
       },
       {
@@ -362,14 +362,14 @@ fn main() {
     // میان‌بر: n نسخه از یک مقدار
     let zeros = vec![0; 10]; // ده صفر
 
-    println!("v = {v:?");
-    println!("w = {w:?");
-    println!("zeros = {zeros:?");
+    println!("v = {v:?}");
+    println!("w = {w:?}");
+    println!("zeros = {zeros:?}");
 
     // pop آخرین عنصر را حذف و با مالکیت کامل برمی‌گرداند
     let last = v.pop();
-    println!("pop شد: {last:?"); // Some(7)
-    println!("v = {v:?");        // [5, 6]
+    println!("pop شد: {last:?}"); // Some(7)
+    println!("v = {v:?}");        // [5, 6]
 }`,
       },
       { type: "h3", text: "خواندن عناصر: [] در برابر get" },
@@ -418,7 +418,7 @@ fn main() {
     for x in &mut v2 {
         *x += 50; // ارجاع باید deref شود تا به مقدار برسیم
     }
-    println!("{v2:?"); // [150, 82, 107]
+    println!("{v2:?}"); // [150, 82, 107]
 
     // با ایندکس و مقدار به‌طور هم‌زمان
     for (i, x) in v.iter().enumerate() {
@@ -717,7 +717,7 @@ fn main() {
     // درج دوباره همان کلید، مقدار قبلی را جایگزین می‌کند
     scores.insert(String::from("سارا"), 21);
 
-    println!("{scores:?");
+    println!("{scores:?}");
 }`,
       },
       { type: "h3", text: "خواندن مقادیر" },
@@ -768,7 +768,7 @@ fn main() {
         *count += 1;
     }
 
-    println!("{counts:?");
+    println!("{counts:?}");
     // {"rust": 3, "سریع": 1, "است": 3, "ایمن": 1, "مدرن": 1} — ترتیب متفاوت است
 }`,
       },
@@ -793,7 +793,7 @@ fn main() {
     if let Some(score) = scores.remove("علی") {
         println!("نمره علی: {score}");
     }
-    println!("باقی‌مانده: {scores:?");
+    println!("باقی‌مانده: {scores:?}");
 }`,
       },
       { type: "h3", text: "ساخت HashMap از Vec با collect" },
@@ -813,7 +813,7 @@ fn main() {
         .zip(ages.into_iter())
         .collect();
 
-    println!("{people:?");
+    println!("{people:?}");
 }`,
       },
       {
@@ -837,7 +837,7 @@ fn main() {
             println!("رأی تکراری: {id}");
         }
     }
-    println!("شناسه‌های یکتا: {seen:?"); // ترتیب نامشخص: {1, 2, 3, 4}
+    println!("شناسه‌های یکتا: {seen:?}"); // ترتیب نامشخص: {1, 2, 3, 4}
 }`,
       },
       {

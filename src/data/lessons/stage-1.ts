@@ -344,7 +344,7 @@ fn main() {
     let count = numbers.len() as f64;
     let average = sum / count;
 
-    println!("اعداد: {:?", numbers);
+    println!("اعداد: {:?}", numbers);
     println!("میانگین: {:.2}", average);
 
     // خواندن از ورودی کاربر

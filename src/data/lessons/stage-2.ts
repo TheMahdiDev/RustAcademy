@@ -210,7 +210,7 @@ fn main() {
 
     // tuple خالی () یعنی «هیچ مقدار» — همان چیزی که توابع بدون بازگشت می‌دهند
     let nothing: () = ();
-    println!("{nothing:?");
+    println!("{nothing:?}");
 }`,
       },
       { type: "h3", text: "انواع ترکیبی: array" },
@@ -224,12 +224,12 @@ fn main() {
 
     squares[0] = 0; // چون mut است می‌توان عوض کرد
     println!("طول: {}", squares.len());
-    println!("همه: {:?", squares);
+    println!("همه: {:?}", squares);
     println!("دومین عنصر: {}", squares[1]);
 
     // میان‌بر: n نسخه از یک مقدار
     let zeros = [0u8; 16]; // شانزده صفر
-    println!("{zeros:?");
+    println!("{zeros:?}");
 }`,
       },
       {
@@ -292,9 +292,9 @@ attempt to add with overflow`,
     let x: u8 = 255;
 
     println!("{}", x.wrapping_add(1));      // 0 — همان رفتار release، بدون panic
-    println!("{:?", x.checked_add(1));     // None — سرریز را به Option گزارش می‌کند
+    println!("{:?}", x.checked_add(1));     // None — سرریز را به Option گزارش می‌کند
     println!("{}", x.saturating_add(1));    // 255 — روی سقف قفل می‌شود
-    println!("{:?", x.overflowing_add(1)); // (0, true) — نتیجه به‌همراه پرچم سرریز
+    println!("{:?}", x.overflowing_add(1)); // (0, true) — نتیجه به‌همراه پرچم سرریز
 }`,
       },
       {
